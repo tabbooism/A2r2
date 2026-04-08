@@ -1,0 +1,5 @@
+{
+  "name": "A2R2 Asset Recovery Dashboard",
+  "description": "Digital footprint analysis and security posture evaluation dashboard for target IP.",
+  "requestFramePermissions": []
+}
